@@ -21,12 +21,6 @@
 
 <br/>
 
-<!-- <a href="https://linkedin.com/in/harirajan007"><img src="https://img.shields.io/badge/%20%20LinkedIn%20%20-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://github.com/HARrrrisoon39"><img src="https://img.shields.io/badge/%20%20GitHub%20%20-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://harirajan7.netlify.app"><img src="https://img.shields.io/badge/%20%20Portfolio%20%20-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/></a>
-<a href="mailto:harirajan2611@gmail.com"><img src="https://img.shields.io/badge/%20%20Gmail%20%20-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a> -->
-<!-- <a href="https://www.instagram.com/harrison._.7"><img src="https://img.shields.io/badge/%20%20Instagram%20%20-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a> -->
-
 <br clear="both">
 
 ## 🎵 Now Playing
@@ -35,12 +29,6 @@
   <a href="https://open.spotify.com/track/0VjIjW4GlUZAMYd2vXMi3b">
     <img src="./now-playing.svg" alt="Now Playing — click to play on Spotify" />
   </a>
-</p>
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/HARrrrisoon39/HARrrrisoon39/output/github-contribution-grid-snake-dark.svg" alt="snake gif" />
 </p>
 
 ## 👀 Visitors & Vibes
